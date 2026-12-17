@@ -1,0 +1,6 @@
+{
+  "name": "The Urban Plate",
+  "description": "The Urban Plate is a modern restaurant and café offering freshly prepared seasonal dishes, artisan coffee, and warm hospitality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
